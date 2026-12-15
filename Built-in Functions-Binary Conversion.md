@@ -9,9 +9,17 @@ To write a Python program to convert the number **16** into its **binary represe
 3. Print the result.
 
 ## 🧾 Program
-
-Add Code Here
+```
+a = int(input("Enter a decimal number: "))
+b = bin(a)
+print("Binary value:", b)
+```
 
 ## Output
+```
+Enter a decimal number: 10
+Binary value: 0b1010
+```
 
 ## Result
+Thus, the Python program to convert a decimal number into binary using the built-in bin() function was executed successfully.
